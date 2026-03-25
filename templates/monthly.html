@@ -1,0 +1,17 @@
+<h2>Monthly Sales</h2>
+
+<table border="1">
+<tr>
+    <th>Product</th>
+    <th>Total Sold</th>
+</tr>
+
+{% for i in data %}
+<tr>
+    <td>{{i[0]}}</td>
+    <td>{{i[1]}}</td>
+</tr>
+{% endfor %}
+</table>
+
+<a href="/dashboard">Back</a>

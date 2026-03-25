@@ -1,0 +1,23 @@
+<h2>Your Products</h2>
+
+<table border="1">
+<tr>
+    <th>Name</th>
+    <th>Price</th>
+    <th>Qty</th>
+    <th>Action</th>
+</tr>
+
+{% for p in data %}
+<tr>
+    <td>{{p[2]}}</td>
+    <td>{{p[3]}}</td>
+    <td>{{p[4]}}</td>
+    <td><a href="/purchase/{{p[0]}}">Buy</a> |
+    <a href="/sale/{{p[0]}}">Sell</a>
+    </td>
+</tr>
+{% endfor %}
+</table>
+
+<a href="/dashboard">Back</a>

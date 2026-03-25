@@ -1,0 +1,19 @@
+<h2>Today's Sales</h2>
+
+<table border="1">
+<tr>
+    <th>Product</th>
+    <th>Qty Sold</th>
+    <th>Date</th>
+</tr>
+
+{% for i in data %}
+<tr>
+    <td>{{i[0]}}</td>
+    <td>{{i[1]}}</td>
+    <td>{{i[2]}}</td>
+</tr>
+{% endfor %}
+</table>
+
+<a href="/dashboard">Back</a>
